@@ -1,10 +1,10 @@
-[![arckhe-curso-videos-ads — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-videos-ads/)
+[![arckhe-curso-videos-ads — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-videos-ads/guia/)
 
 # arckhe-curso-videos-ads — ARCKHÉ AI
 
 Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
-**URL:** https://linnoff88-dev.github.io/arckhe-curso-videos-ads/
+**URL:** https://linnoff88-dev.github.io/arckhe-curso-videos-ads/guia/
 
 ## Estrutura
 
@@ -19,7 +19,7 @@ Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
 ## Navegação
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-curso-videos-ads/)
+- [Página publicada](https://linnoff88-dev.github.io/arckhe-curso-videos-ads/guia/)
 - [Repositório](https://github.com/linnoff88-dev/arckhe-curso-videos-ads)
 
 ---
