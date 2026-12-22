@@ -1,27 +1,28 @@
-[![arckhe-curso-videos-ads — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-videos-ads/guia/)
-
 # arckhe-curso-videos-ads — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-curso-videos-ads](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-videos-ads/guia/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-curso-videos-ads/guia/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-curso-videos-ads/guia/](https://linnoff88-dev.github.io/arckhe-curso-videos-ads/guia/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `en/` | Conteúdo publicado |
-| `es/` | Conteúdo publicado |
-| `i18n/` | Conteúdo publicado |
-| `trilha1-cinema-seedance/` | Conteúdo publicado |
-| `trilha2-ugc-prompts/` | Conteúdo publicado |
-| `trilha3-sistemas-video/` | Conteúdo publicado |
+- `en`
+- `es`
+- `guia`
+- `i18n`
+- `index.html`
+- `trilha1-cinema-seedance`
+- `trilha2-ugc-prompts`
+- `trilha3-sistemas-video`
 
-## Navegação
+## Na mesma família (N2)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-curso-videos-ads/guia/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-curso-videos-ads)
+Outros projetos do núcleo **N2** — Produção de vídeo — fábricas, motores e pipelines:
+
+- [magi2](https://linnoff88-dev.github.io/arckhe-magi2/guia/)
+- [microdramas-auto](https://linnoff88-dev.github.io/arckhe-microdramas-auto/guia/)
+- [formacao-cinema-ia-fabrica-v72](https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-curso-videos-ads](https://github.com/linnoff88-dev/arckhe-curso-videos-ads)
+ARCKHÉ AI · [arckhe-curso-videos-ads](https://github.com/linnoff88-dev/arckhe-curso-videos-ads)
